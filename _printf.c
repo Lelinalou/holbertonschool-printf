@@ -3,13 +3,12 @@
 int _printf(const char *format, ...)
 {
 	int j = 0, count = 0;
-	int (*pf)(va_list);	
+	int (*pf)(va_list);
 	va_list args;
-	va_start(args, format);
-
 
 	if (format == NULL)
 		return (-1);
+	va_start(args, format);
 	while (format[j] != '\0')
 	{
 		if (format[j] == '%')
@@ -35,7 +34,7 @@ int _printf(const char *format, ...)
 			_putchar(format[j]);
 			count++;
 			j++;
-		}	
+		}
 	}
 	va_end(args);
 	return (count);
