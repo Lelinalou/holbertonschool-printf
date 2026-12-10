@@ -1,5 +1,11 @@
 #include "main.h"
 
+/**
+ * _printf - produces output according to a format
+ * @format: format string containing the characters and format specifiers
+ *
+ * Return: number of characters printed (excluding null byte)
+ */
 int _printf(const char *format, ...)
 {
 	int j = 0, count = 0;
