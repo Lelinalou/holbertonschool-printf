@@ -96,7 +96,7 @@ Ce tableau de correspondance évite une longue suite de `if` ou un `switch` : po
 
                    --------------------------------------------------------------------
 
-- 2ème Diagramme réalisé après la création du _printf : ![Diagramme final](images/diagramme_final.png)
+- 2ème Diagramme réalisé après la création du _printf : ![Diagramme final](images/diagramme_finalV2.png)
 
 
 ### Étapes détaillées
